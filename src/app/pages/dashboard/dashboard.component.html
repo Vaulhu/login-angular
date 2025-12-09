@@ -1,0 +1,12 @@
+<div class="container">
+  <div class="dashboard-card">
+    <h1>Bienvenido!</h1>
+    
+    <div class="user-info">
+      <p>Iniciaste sesión como: </p>
+      <h3>{{ authService.currentUser() }}</h3>
+    </div>
+
+    <button class="logout-btn" (click)="authService.logout()">Cerrar Sesión</button>
+  </div>
+</div>
